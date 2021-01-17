@@ -4,7 +4,10 @@
 </p>
 
 
-***** Descrição curta
+<p align="center">
+  Expandindo as barreiras da Educação!
+</p>
+
 
 
 
