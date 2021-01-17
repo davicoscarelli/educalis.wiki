@@ -81,11 +81,3 @@ Digite `ng e2e` no terminal para executar os testes end-to-end via [Protractor](
 To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI README](https://github.com/angular/angular-cli/blob/master/README.md).
 
 
-## :heart: Nosso time dos sonhos
-
-- [Davi Coscarelli](https://www.linkedin.com/in/davicoscarelli) (Desenvolvedor)
-- [Joyce Souza](https://www.linkedin.com/in/joyce-souza-04819523/) (Negócios)
-- [Juliana Aintablian](https://www.linkedin.com/in/juliana-aintablian/) (Desenvolvedora)
-- [Leonardo Braga](https://www.linkedin.com/in/leonardobbarcelos/) (Educação)
-- [Luan Calil](https://www.linkedin.com/in/luancalil/) (UX Designer)
-- [Maira Manfro](https://www.linkedin.com/in/maira-gazzi-manfro-a1a7b4192/) (Marketing)
