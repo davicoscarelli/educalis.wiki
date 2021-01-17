@@ -1,6 +1,6 @@
 
 <h2 align="center"> 
-<img alt="Educalis logo" title="#Educalis" src="src/assets/img/readme/logo.png" width="250px" />
+<img alt="Educalis logo" title="#Educalis" src="https://user-images.githubusercontent.com/48040161/104676581-07d35f00-56be-11eb-8e84-a8760a4b9ba1.jpg" width="250px" />
 <h3 align="center">Expandindo as fronteiras da educação</h3>
 </h2>
 
